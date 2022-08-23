@@ -4,3 +4,14 @@ In the System Verilog the array Manipulation method are the built in method used
 ## Array locator Method
 we declare the array with some elements by using the array locator method we can filter the values of the existing array by using the with clause evaluation conditions and all the element satisfyingly the condition are put in an array or return the value. The array locator method uses the with clause  for the below methods
 
+* ### find(): 
+This method is used to find the value in the existing array based on with clause conditional expressions.
+
+* ### find_index():
+It is used to write the indices of all the element which satisfy the condition or given expressions.
+
+* ### find_first():
+write the first element which satisfy the given expression or condition and does not check the condition for other element in the array it will return only the first element
+*
+* ### find_first_index():
+
