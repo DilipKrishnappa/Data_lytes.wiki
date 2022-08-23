@@ -47,12 +47,34 @@ The Array ordering method used to sort the array in reverse manner, sort the ele
 * ### Reverse():
 Return the Array element in the reverse order.
 
-* ### sort();
+* ### sort():
 sort the array element in the ascending order.
 
-* ### rsort();
+* ### rsort():
 sort the array elements in the descending order reverse of sort() method.
 
-* ### shuffle();
+* ### shuffle():
 
 Shuffle the order of the array element such that the index position of the existing array does not match with the resultant array. we can use the loop to shuffle the location of the array element.
+
+# Array Reduction Method
+
+* ### sum():
+
+Return the output by adding the all the element in the existing array.
+
+* ### product():
+
+Return the output by multiplying the all the element in the existing array.
+
+* ### and():
+
+Return the output by doing the bitwise AND (&) operation to the all array element.
+
+* ### or():
+
+Return the output by doing the bitwise OR(|) operation for all array element.
+
+* ### xor():
+
+Return the output by doing the bitwise XOR(^) operation for all array element
