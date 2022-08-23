@@ -14,4 +14,10 @@ It is used to write the indices of all the element which satisfy the condition o
 write the first element which satisfy the given expression or condition and does not check the condition for other element in the array it will return only the first element
 *
 * ### find_first_index():
+used to return the first index of an array based on the given condition 
 
+* ### find_last():
+return the last value of the array which satisfy the given expression the given expression is evaluate for whole existing array, then the resultant array  
+last element is used to display.
+
+* ###  
