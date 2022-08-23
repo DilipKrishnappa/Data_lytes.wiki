@@ -22,4 +22,22 @@ return the last value of the array which satisfy the given expression the given 
 * ###  find_last_index():
 return the last index of the array which satisfy the given expression the given expression is evaluate for whole existing array, then the resultant array last element index is used to display.
 
+# The Array Locator Method optional 'with' clause
 
+* ### min():
+
+write the element with minimum value or based on the condition that is evaluated to minimum.
+
+* ### max():
+
+write the element with maximum value or based on the condition that is evaluated to maximum.
+
+* ### unique():
+
+write the array element which are different values or  based on the unique expression/condition return the unique value.
+
+* ### unique_index():
+
+return the array element index whose values are different based on the unique expression/condition return the index of each different/unique values
+
+# Array Ordering method
