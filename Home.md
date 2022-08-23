@@ -41,3 +41,18 @@ write the array element which are different values or  based on the unique expre
 return the array element index whose values are different based on the unique expression/condition return the index of each different/unique values
 
 # Array Ordering method
+
+The Array ordering method used to sort the array in reverse manner, sort the element in ascending and descending order.
+
+* ### Reverse():
+Return the Array element in the reverse order.
+
+* ### sort();
+sort the array element in the ascending order.
+
+* ### rsort();
+sort the array elements in the descending order reverse of sort() method.
+
+* ### shuffle();
+
+Shuffle the order of the array element such that the index position of the existing array does not match with the resultant array. we can use the loop to shuffle the location of the array element.
