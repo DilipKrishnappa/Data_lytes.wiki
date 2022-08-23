@@ -17,7 +17,7 @@ write the first element which satisfy the given expression or condition and does
 used to return the first index of an array based on the given condition 
 
 * ### find_last():
-return the last value of the array which satisfy the given expression the given expression is evaluate for whole existing array, then the resultant array  
-last element is used to display.
+return the last value of the array which satisfy the given expression the given expression is evaluate for whole existing array, then the resultant array last element is used to display.
 
-* ###  
+* ###  find_last_index():
+return the last index of the array which satisfy the given expression the given expression is evaluate for whole existing array, then the resultant array last element index is used to display.
