@@ -2,9 +2,13 @@
 The Queue is a datatype used to have the variable size ordered collection of same datatypes in unpacked array format. used to insert the element in the array and delete the element in the array by both the ends. queue is like buffer used to model the first in first out(FIFO) and last in fast out (LIFO).
 
         `Syntax: data_type name[$];
+                 data_type- data_type of queue element
+                 name - name of the queue
+                 [$] - declare the unbounded queue
+
 There are two types of queue declaration
 ## 1. bounded
-### The queue as the size limit. we need to provide the max value while declare the queue
+### The queue as the size limit. we need to provide the max value while declare the queue 
         `syntax: data_type name[$:255];
          Here $- first element
               255 - last element
@@ -18,7 +22,25 @@ There are two types of queue declaration
    ### size():
    Display the number of element in the queue if the queue is empty display the empty array. example: '{}
    
-  ### insert(index, queue_item):
+  ### insert(index, queue_element): 
+  It is used to insert the queue element in the particular index position. 
+  
+  ### delete():
+   It is used to delete the queue element of specified index position. 
+ 
+  ### pop.front():
+  It remove the queue element from the front of the queue and return the first queue element.
+
+  ### pop.back():
+  It remove the queue element from the back of th queue and return the queue last queue element.
+  
+  ### push.front():
+  It insert the queue element to the front of the queue.
+  
+  ### push.back():
+  It insert the queue element to the back of the queue.
+  
+     
   
 
  
