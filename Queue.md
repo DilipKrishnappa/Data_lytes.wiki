@@ -12,12 +12,18 @@ There are two types of queue declaration
         `syntax: data_type name[$:255];
          Here $- first element
               255 - last element
+
+![bounded queue](https://user-images.githubusercontent.com/110412474/186423427-f222976c-7179-40ac-83fb-0ae011222e72.jpg)
+
+                            Fig.1: Bounded queue with push and pop operation
 ## 2. unbounded
 ###  The queue as no size limit.we do not provide an size of queue it is a variable size queue
     `syntax: data_type name[1:$];
      Here 1 - first element
           $ - last element
+![unbounded queue](https://user-images.githubusercontent.com/110412474/186423948-b22286aa-8de7-4dde-9b0e-08bbdf394306.jpg)
 
+                            Fig.2: Unbounded queue with push and pop operation                         
 ## Queue Methods
    ### size():
    Display the number of element in the queue if the queue is empty display the empty array. example: '{}
@@ -41,7 +47,16 @@ There are two types of queue declaration
   It insert the queue element to the back of the queue.
   
      
-  
+
+Method | Description
+-- | --
+size() | returns the number of items in the queue
+insert() | inserts the given item at the specified index position
+delete() | deletes the item at the specified index position
+push_front() | inserts the given element at the front of the queue
+push_back() | inserts the given element at the end of the queue
+pop_front() | removes and returns the first element of the queue
+pop_back() | removes and returns the last element of the queue
 
  
 
