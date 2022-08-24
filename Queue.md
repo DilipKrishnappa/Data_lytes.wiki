@@ -15,8 +15,11 @@ There are two types of queue declaration
           $ - last element
 
 ## Queue Methods
-   ### size();
-   display the number of element in the queue if the queue is empty display the empty array. example: '{}
+   ### size():
+   Display the number of element in the queue if the queue is empty display the empty array. example: '{}
+   
+  ### insert(index, queue_item):
+  
 
  
 
