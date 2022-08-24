@@ -103,5 +103,5 @@ shuffle() | shuffle the array element such that the value of index is in Randomi
 sum() | return the sum of all the element
 product() | return the product of all the element
 and() | Return the bitwise AND(&) of all the element
-or() | Return the bitwise OR(|) of all the element in an array
+or() | Return the bitwise OR of all the element in an array
 xor() | Return the bitwise XOR(^) of all the element in an array
