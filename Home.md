@@ -8,26 +8,45 @@ In the System Verilog the array Manipulation method are the built in method used
 ## Array locator Method
 we declare the array with some elements by using the array locator method we can filter the values of the existing array by using the with clause evaluation conditions and all the element satisfyingly the condition are put in an array or return the value. The array locator method uses the with clause  for the below methods
 
-Example:  consider the array of five elements  array[5] = {"bangalore", "yelahanka", "maruthinagar", "oldtown", "newtown"};
-         The ASCII value for b=098, y=121, m=109, o=111, n=110.
-Note: The string is compared with the ASCII character 
-  1. To find the array from the existing array we use the function- array.find(check) with clause expression(check>="oldtown").The output string is stored in "result" the expression to find is as follow: result = array.find(check) with (check >="oldtown"). The ASCII value for b=098, y=121, m=109, o=111, n=110. it will check the condition it check first character of each string with the first character of "oldtown" and print the output '{"yelahanka", "oldtown"}.
-2. To find the array index position from the existing array we use function - array.find_index(check)
+Example:  consider the array of five elements, 
+
+array[5] = {"bangalore", "yelahanka", "maruthinagar", "oldtown", "newtown"};  
+
+The ASCII value for b=098, y=121, m=109, o=111, n=110.  
+
+Note: Here the comparison happens with the each ascii character of a string with the another string's of each ascii character sequentially. If the first ascii value of each character of a string is same, then it will compare the next ascii character of a string.  
 
 * ### find(): 
+
 This method is used to find the value in the existing array based on with clause conditional expressions.
+
+Expression: result = array.find(check) with (check >="oldtown)"  
+It will find the string from the existing array based on the condition (check >="oldtown) and print the output '{"yelahanka", "oldtown"}.
+
 
 * ### find_index():
 It is used to write the indices of all the element which satisfy the condition or given expressions.
 
+Expression :  a = array.find_index(check) with (check =="yelahanka");  
+It will find the index position of the string "yelahanka" and print the output index position of string "yelahanka" as '{1}
+
 * ### find_first():
 write the first element which satisfy the given expression or condition and does not check the condition for other element in the array it will return only the first element
-*
+
+Expression : result = array.find_first(check) with (check < "yelahanka" & check >= "newton" );
+It will find the string which will satisfy the condition and return the first string from the output array as '{"oldtown"}   
+
 * ### find_first_index():
 used to return the first index of an array based on the given condition 
 
+Expression: a = array.find_first_index(check) with (check < "yelahanka");  
+It will find the index position of the string if the string match with the condition then it will print the index position of matched string it will not check for the other string character in the existing string it only print the first index position of an array  as'{0} 
+
 * ### find_last():
 return the last value of the array which satisfy the given expression the given expression is evaluate for whole existing array, then the resultant array last element is used to display.
+
+Expression :  result = array.find_last(check) with (check < "oldtown");  
+It will find all the array element which will match the condition and print only the last array element as '{"newtown"} 
 
 * ###  find_last_index():
 return the last index of the array which satisfy the given expression the given expression is evaluate for whole existing array, then the resultant array last element index is used to display.
