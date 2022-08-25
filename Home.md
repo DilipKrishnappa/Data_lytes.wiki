@@ -56,39 +56,59 @@ It will find all the index position of the element which will match the conditio
 
 # The Array Locator Method optional 'with' clause
 
+Example: consider array of five elements 
+
+array[8] = {1,9,9,7,2,7,0,6}
+
 * ### min():
 
-write the element with minimum value or based on the condition that is evaluated to minimum.
+write the element with minimum value or based on the condition that is evaluated to minimum.  
+expression: mix(): It will return the minimum value from the array of eight element. output: '{0}
 
 * ### max():
 
-write the element with maximum value or based on the condition that is evaluated to maximum.
+write the element with maximum value or based on the condition that is evaluated to maximum.  
+Expression : max(): It will return the maximum value from the array of eight element. output: '{9}
 
 * ### unique():
 
-write the array element which are different values or  based on the unique expression/condition return the unique value.
+write the array element which are different values or  based on the unique expression/condition return the unique value.  
+
+Expression : unique(): It will return the unique value form the array of eight element if the values are repeated it will return only once.  
+output = '{0,1,2,6,7,9}
 
 * ### unique_index():
 
-return the array element index whose values are different based on the unique expression/condition return the index of each different/unique values
+return the array element index whose values are different based on the unique expression/condition return the index of each different/unique values  
+Expression: unique_index(): Return all the indices which is having the unique value. output = '{6,0,4,7,3,1}  
 
 # Array Ordering method
 
 The Array ordering method used to sort the array in reverse manner, sort the element in ascending and descending order.
 
+Example: consider the array of eight element
+
+array[8] : {2,7,1,9,9,7,0,6}
+
 * ### Reverse():
-Return the Array element in the reverse order.
+
+Return the Array element in the reverse order.  
+Expression: reverse()- reverse the order of array and return the array elements. output = '{6,0,7,9,9,1,7,2}
 
 * ### sort():
-sort the array element in the ascending order.
+
+sort the array element in the ascending order.  
+Expression: sort() - sort the array element in ascending order. output = '{0,1,2,6,7,7,9,9}
 
 * ### rsort():
-sort the array elements in the descending order reverse of sort() method.
+
+sort the array elements in the descending order reverse of sort() method.  
+Expression: rsort() - reverse sort the array element in descending order. ouptut = '{9,9,7,7,6,2,1,0)
 
 * ### shuffle():
 
-Shuffle the order of the array element such that the index position of the existing array does not match with the resultant array. we can use the loop to shuffle the location of the array element.
-
+Shuffle the order of the array element such that the index position of the existing array does not match with the resultant array. we can use the loop to shuffle the location of the array element.  
+Expression: shuffle() - shuffle the array element 
 # Array Reduction Method
 
 * ### sum():
