@@ -52,7 +52,7 @@ It will find all the array element which will match the condition and print only
 return the last index of the array which satisfy the given expression the given expression is evaluate for whole existing array, then the resultant array last element index is used to display.
 
 Expression:  a = array.find_last_index(check) with (check < "oldtown");  
-It will find 
+It will find all the index position of the element which will match the condition and print only the last array index position as '{4}
 
 # The Array Locator Method optional 'with' clause
 
