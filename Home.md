@@ -108,28 +108,41 @@ Expression: rsort() - reverse sort the array element in descending order. ouptut
 * ### shuffle():
 
 Shuffle the order of the array element such that the index position of the existing array does not match with the resultant array. we can use the loop to shuffle the location of the array element.  
-Expression: shuffle() - shuffle the array element 
+Expression: shuffle() - shuffle the array element such that the indcies place value should be different for each shuffle
+for loop is used to shuffle the array elements
+ output: 1st shuffle:'{9,0,9,2,7,6,7,1}  
+         2nd shuffle:'{2,7,7,1,9,9,6,0}  
+         3rd shuffle:'{1,0,6,9,7,7.2.9} 
+
 # Array Reduction Method
+
+Example: consider array of four element  
+array[4]: {2,7,0,6}  
 
 * ### sum():
 
 Return the output by adding the all the element in the existing array.
+Expression: sum() - Return the sum of all the array element. output : 15  
 
 * ### product():
 
-Return the output by multiplying the all the element in the existing array.
+Return the output by multiplying the all the element in the existing array.  
+Expression: product() - Return the product of all array element. output: 0
 
 * ### and():
 
-Return the output by doing the bitwise AND (&) operation to the all array element.
+Return the output by doing the bitwise AND (&) operation to the all array element.  
+Expression: and() - return the bitwise and() value of all the element. output: 000
 
 * ### or():
 
-Return the output by doing the bitwise OR(|) operation for all array element.
+Return the output by doing the bitwise OR(|) operation for all array element.  
+Expression: or() - Return the bitwise or()value of all the element. ouptut: 111  
 
 * ### xor():
 
-Return the output by doing the bitwise XOR(^) operation for all array element
+Return the output by doing the bitwise XOR(^) operation for all array element  
+Expression: xor() - Return the bitwise xor() value of all the element. ouptut:011
 
 
 Method | Description
