@@ -9,8 +9,9 @@ In the System Verilog the array Manipulation method are the built in method used
 we declare the array with some elements by using the array locator method we can filter the values of the existing array by using the with clause evaluation conditions and all the element satisfyingly the condition are put in an array or return the value. The array locator method uses the with clause  for the below methods
 
 Example:  consider the array of five elements  array[5] = {"bangalore", "yelahanka", "maruthinagar", "oldtown", "newtown"};
-  1. to find the array array.find(check) from the existing array with clause expression(check>="oldtown")
-The output string is stored in "result" the expression to find is as follow: result = array.find(check) with (check >="oldtown"). The ASCII value for b=
+  1. To find the array from the existing array we use the function- array.find(check) with clause expression(check>="oldtown")
+The output string is stored in "result" the expression to find is as follow: result = array.find(check) with (check >="oldtown"). The ASCII value for b=098, y=121, m=109, o=111, n=110. it will check the condition it check first character of each string with the first character of "oldtown" and print the output '{"yelahanka", "oldtown"}.
+2.
 
 * ### find(): 
 This method is used to find the value in the existing array based on with clause conditional expressions.
