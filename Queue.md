@@ -48,11 +48,13 @@ Example.1 : consider the variable size queue named as queue1 = {2,7,1,9,9,7}, th
 Example.2 : consider the variable size queue named as queue1 ={"manipal", "bangalore", "udupi"}; The output is shown in below Fig.2
   ### pop.front():
   It remove the queue element from the front of the queue and return the first queue element.  
-  Expression: pop.front()- Remove the array element "manipal" from the queue1. output : "manipal".  
+  Expression: pop.front()- Remove the array element from the front of the queue1 i.e "manipal" from the queue1.   
  Now  After removing the array element the queue1 as the elements. queue1 ={ "bangalore", "udupi"};
 
   ### pop.back():
-  It remove the queue element from the back of th queue and return the queue last queue element.
+  It remove the queue element from the back of th queue and return the queue last queue element.  
+  Expression: pop.back() - Remove the array element from the back of the queue1 i.e "udupi" from the queue1.  
+  Now After removing the array element the queue1 as the elements. queue1 = `{"bangalore"}
   
   ### push.front():
   It insert the queue element to the front of the queue.
