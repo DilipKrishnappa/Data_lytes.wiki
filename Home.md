@@ -8,7 +8,7 @@ In the System Verilog the array Manipulation method are the built in method used
 ## Array locator Method
 we declare the array with some elements by using the array locator method we can filter the values of the existing array by using the with clause evaluation conditions and all the element satisfyingly the condition are put in an array or return the value. The array locator method uses the with clause  for the below methods
 
-Example:  consider the array of five elements, 
+Example:  consider the array of five elements, shown the output in Fig.2.1:, 
 
 array[5] = {"bangalore", "yelahanka", "maruthinagar", "oldtown", "newtown"};  
 
@@ -54,9 +54,12 @@ return the last index of the array which satisfy the given expression the given 
 Expression:  a = array.find_last_index(check) with (check < "oldtown");  
 It will find all the index position of the element which will match the condition and print only the last array index position as '{4}
 
+![newarrayfind](https://user-images.githubusercontent.com/110412474/186823831-8aa6de65-6db3-446e-8c13-b9b541aca0aa.JPG)
+                                      
+                                               Fig.2.1: Array Locator Method
 # The Array Locator Method optional 'with' clause
 
-Example: consider array of five elements 
+Example: consider array of five elements, shown the output in Fig:2.2
 
 array[8] = {1,9,9,7,2,7,0,6}
 
@@ -82,11 +85,15 @@ output = '{0,1,2,6,7,9}
 return the array element index whose values are different based on the unique expression/condition return the index of each different/unique values  
 Expression: unique_index(): Return all the indices which is having the unique value. output = '{6,0,4,7,3,1}  
 
+![newmax2](https://user-images.githubusercontent.com/110412474/186824043-319638ce-3631-427c-89c4-1a27dd814504.JPG)
+                                      
+                                            Fig.2.2:Array Locator Method
+
 # Array Ordering method
 
 The Array ordering method used to sort the array in reverse manner, sort the element in ascending and descending order.
 
-Example: consider the array of eight element
+Example: consider the array of eight element, shown the output in Fig.3:
 
 array[8] : {2,7,1,9,9,7,0,6}
 
@@ -114,9 +121,12 @@ for loop is used to shuffle the array elements
          2nd shuffle:'{2,7,7,1,9,9,6,0}  
          3rd shuffle:'{1,0,6,9,7,7.2.9} 
 
-# Array Reduction Method
+![neworder3](https://user-images.githubusercontent.com/110412474/186824542-9e5c7cf8-468a-4409-aa04-8fd4901a3117.JPG)
+                                     
+                                           Fig.3: Array ordering method
+# Array Reduction Method  
 
-Example: consider array of four element  
+Example: consider array of four element, shown the output in Fig.4: 
 array[4]: {2,7,0,6}  
 
 * ### sum():
@@ -144,7 +154,9 @@ Expression: or() - Return the bitwise or()value of all the element. ouptut: 111
 Return the output by doing the bitwise XOR(^) operation for all array element  
 Expression: xor() - Return the bitwise xor() value of all the element. ouptut:011
 
-
+![newreduction4](https://user-images.githubusercontent.com/110412474/186825000-4e4f6341-d933-47e1-8638-4fad88e1d0f5.JPG)
+                                      
+                                                     Fig.4:Array Reduction Method
 Method | Description
 -- | --
 find() | Returns all elements satisfying the given expression
