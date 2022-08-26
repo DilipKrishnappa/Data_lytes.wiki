@@ -33,6 +33,9 @@ There are two types of queue declaration
   
   ### delete():
    It is used to delete the queue element of specified index position. 
+![newqueue1](https://user-images.githubusercontent.com/110412474/186828089-8a0c6a3a-1301-42a4-ae97-21890aa8b40d.JPG)
+
+                          Fig.1: Queue Method Example.1
  
   ### pop.front():
   It remove the queue element from the front of the queue and return the first queue element.
@@ -46,6 +49,9 @@ There are two types of queue declaration
   ### push.back():
   It insert the queue element to the back of the queue.
   
+![newqueue2](https://user-images.githubusercontent.com/110412474/186828222-396f58a1-fdb4-4e89-88a6-506185f9495a.JPG)
+
+                             Fig.2:Queue Method Example.2
      
 
 Method | Description
