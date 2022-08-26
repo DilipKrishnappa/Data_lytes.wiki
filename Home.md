@@ -121,10 +121,11 @@ for loop is used to shuffle the array elements
          2nd shuffle:'{2,7,7,1,9,9,6,0}  
          3rd shuffle:'{1,0,6,9,7,7.2.9} 
 
-![neworderqueue1](https://user-images.githubusercontent.com/110412474/186827438-dc9e0e54-d0af-4ce4-9726-be5c066d65c3.JPG)
+![neworderqueue1](https://user-images.githubusercontent.com/110412474/186827757-adc5cbd6-dfbb-4617-9fd6-152614cfd7b2.JPG)
+
 
                                      
-                                           Fig.3: Array ordering method
+                                         Fig.3: Array ordering method
 # Array Reduction Method  
 
 Example: consider array of four element, shown the output in Fig.4: 
