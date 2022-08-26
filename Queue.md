@@ -105,7 +105,7 @@ It insert the queue element to the back of the queue.
   Expression: push.back("udupi")- Insert the array element to the back of the queue1  
   After push,back() the array elements of the queue1 is '{"yelahanka", "bangalore", "udupi"}
 
-The below Figure.2 shows the output of pop.front(), pop.back(), push.front(), push.back(), Methods of Queue
+The below Figure.2 shows the output of pop.front(), pop.back(), push.front(), push.back(), Methods of Queue.
   
 ![newqueue2](https://user-images.githubusercontent.com/110412474/186828222-396f58a1-fdb4-4e89-88a6-506185f9495a.JPG)
 
