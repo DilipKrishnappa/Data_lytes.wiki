@@ -39,7 +39,7 @@ The ASCII value for b=098, y=121, m=109, o=111, n=110.
 
 Note: Here the comparison happens with the each ascii character of a string with the another string's of each ascii character sequentially. If the first ascii value of each character of a string is same, then it will compare the next ascii character of a string.  
 
-****find():****  
+* ****find():****  
 
 This method is used to find the value in the existing array based on with clause conditional expressions.
 
@@ -47,35 +47,35 @@ Expression: result = array.find(check) with (check >="oldtown)"
 It will find the string from the existing array based on the condition (check >="oldtown), here the ascii value of 'y' is greater than o ,so it will print the output '{"yelahanka", "oldtown"}.
 
 
-****find_index():****  
+* ****find_index():****  
 
 It is used to write the indices of all the element which satisfy the condition or given expressions.
 
 Expression :  a = array.find_index(check) with (check =="yelahanka");  
 It will find the index position of the string "yelahanka" and print the output index position of string "yelahanka" as '{1}.
 
-****find_first():****  
+* ****find_first():****
 
 Write the first element which satisfy the given expression or condition and does not check the condition for other element in the array it will return only the first element.
 
 Expression : result = array.find_first(check) with (check < "yelahanka" & check >= "newton" );
 It will find the string which will satisfy the condition, here the 'o' has great ascii value than n and lesser than y, so it will return the first string from the output array as '{"oldtown"}.   
 
-****find_first_index():****  
+* ****find_first_index():****  
 
 Used to return the first index of an array based on the given condition. 
 
 Expression: a = array.find_first_index(check) with (check < "yelahanka");  
 It will find the index position of the string if the string match with the condition then it will print the index position of matched string it will not check for the other string character in the existing string it only print the first index position of an array, here 'b' as less ascii value compared to 'y', so the output is '{0}. 
 
-****find_last():****  
+* ****find_last():****
 
 Return the last value of the array which satisfy the given expression the given expression is evaluate for whole existing array, then the resultant array last element is used to display.
 
 Expression :  result = array.find_last(check) with (check < "oldtown");  
 It will find all the array element which will match the condition, here 'b', 'm' and 'n' are having less ascii value compared to 'o', so it will print only the last array element as '{"newtown"} .
 
-****find_last_index():****  
+* ****find_last_index():****  
 
 Return the last index of the array which satisfy the given expression the given expression is evaluate for whole existing array, then the resultant array last element index is used to display.
 
@@ -184,7 +184,7 @@ Return the output by doing the bitwise AND (&) operation to the all array elemen
      (&)   110    
     output:000
 
-* **** or():****
+* ****or():****
 
 Return the output by doing the bitwise OR(|) operation for all array element.  
     
