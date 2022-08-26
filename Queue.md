@@ -73,7 +73,7 @@ Example.2 : consider the variable size queue named as queue1 ={"manipal", "banga
 
 Method | Description
 -- | --
-size() | returns the number of items in the queue
+size() |  returns the number of items in the queue
 insert() | inserts the given item at the specified index position
 delete() | deletes the item at the specified index position
 push_front() | inserts the given element at the front of the queue
