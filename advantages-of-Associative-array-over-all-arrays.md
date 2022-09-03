@@ -194,8 +194,29 @@ OUTPUT:
     // queue1 : '{"Yelahanka", "banglaore", "udupi"}  
     exit
   
- **Advantages of Queue over Dynamic & Associative Array**
-2. In queue we can insert the element at any index position using the method **function delete(index , element);**
+ **Advantages of Queue over Dynamic & Associative Array**  
+
+2. In queue we can insert the element at any index position using the method **function delete(index , element);** but in dynamic and associative array we can't insert the element in the array.  
+
+code:
+
+     `module queue_data_type;
+      string queue1[$];
+      int queue2[$];
+     initial 
+     begin
+     queue1 = {"banglaore", "udupi"};
+       queue1.insert(0, "manipal");
+      $display("Insert the array element at 0 index position of queue1: {%0p}", queue1);
+     end 
+    endmodule
+
+OUTPUT:
+
+      `run -all      
+      // Insert the array element at 0 index position of queue1: {{manipal} {banglaore} {udupi}}  
+      exit  
+  
   
 
 
