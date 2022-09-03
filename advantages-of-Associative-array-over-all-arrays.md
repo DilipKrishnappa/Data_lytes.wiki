@@ -146,7 +146,11 @@ OUTPUT:
 
 ---
 
+# Advantages of Queue over all arrays
 
+1. In queue the main advantage is push & pop operation.  
+The push used to insert the element in to queue.  
+The push as two function push_back(input element_t i 
 
 
 
