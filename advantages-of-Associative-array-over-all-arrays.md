@@ -194,7 +194,8 @@ OUTPUT:
     // queue1 : '{"Yelahanka", "banglaore", "udupi"}  
     exit
   
-  
+ **Advantages of Queue over Dynamic & Associative Array**
+2. In queue we can insert the element at any index position using the method **function delete(index , element);**
   
 
 
