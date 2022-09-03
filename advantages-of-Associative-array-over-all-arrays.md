@@ -149,8 +149,53 @@ OUTPUT:
 # Advantages of Queue over all arrays
 
 1. In queue the main advantage is push & pop operation.  
-The push used to insert the element in to queue.  
-The push as two function push_back(input element_t i 
+* The push used to insert the element in to queue.  
+* The push as two methods **function push_back(input element_t); & function push_front(input element_t);**
+* The pop as two methods **function pop_front(); & function pop_back();**
+
+code:   
+
+    `module queue_data_type;
+     string queue1[$];
+    initial 
+     begin
+     queue1 = {"manipal", "banglaore", "udupi"};
+      $display("\nRemove the array element at first index position of queue1:%p",queue1.pop_front());
+      $display("\n After removing the 'manipal' from queue1 is :%p", queue1);
+      $display("\nRemove the array element at last index position of queue1: %p", queue1.pop_back());
+      $display("\n After removing the 'udupi' from queue1 is :%p", queue1);
+      queue1.push_front("Yelahanka");
+      $display("\ninsert the array element at first index position of queue1:output");
+      $display("\n queue1: %p", queue1);
+      queue1.push_back("udupi");
+       $display("\ninsert the array element at last index position of queue1: ouptut");
+       $display("\n queue1 : %p", queue1);
+    end 
+  endmodule
+  
+
+OUTPUT:
+
+    `run -all  
+     // Remove the array element at first index position of queue1:"manipal"  
+
+     // After removing the 'manipal' from queue1 is :'{"banglaore", "udupi"}  
+ 
+     // Remove the array element at last index position of queue1: "udupi"  
+  
+    // After removing the 'udupi' from queue1 is :'{"banglaore"}  
+ 
+    // insert the array element at first index position of queue1:output  
+ 
+    // queue1: '{"Yelahanka", "banglaore"}  
+ 
+    // insert the array element at last index position of queue1: ouptut  
+
+    // queue1 : '{"Yelahanka", "banglaore", "udupi"}  
+  exit
+  
+  
+  
 
 
 
