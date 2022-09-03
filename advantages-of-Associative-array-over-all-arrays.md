@@ -192,7 +192,7 @@ OUTPUT:
     // insert the array element at last index position of queue1: ouptut  
 
     // queue1 : '{"Yelahanka", "banglaore", "udupi"}  
-  exit
+    exit
   
   
   
