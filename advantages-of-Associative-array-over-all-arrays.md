@@ -1,6 +1,6 @@
 # Advantages of Associative array over all arrays 
 
-**1.** The ****‘exist’**** method is used in the associative array to find the index element where this method is not used in associative and dynamic array.
+**1.** The ****function exists(input index);**** method is used in the associative array to find the index element where this method is not used in associative and dynamic array.
 
 code:  
 
@@ -25,7 +25,7 @@ OUTPUT:
      the element exist= {"Dilip":12}   
      exit 
 
-* In Dynamic array & queue  there is no such method like  **function exists(input index)** to find the array element if we use  **function exists(input index)** in dynamic array the following error is occur:
+* In Dynamic array & queue  there is no such method like  **function exists(input index);** to find the array element if we use  **function exists(input index);** in dynamic array the following error is occur:
 Dynamic array:    
 code:  
 
@@ -106,7 +106,7 @@ OUTPUT:
 
 **Associative array over dynamic array and fixed array.**
 
-**3.We can delete the particular index element in Associative array by using **function void delete(input index)** but in dynamic and fixed type we can't use **function void delete(input index)** to delete the particular index.  
+**3**.We can delete the particular index element in Associative array by using **function void delete(input index);** but in dynamic and fixed type we can't use **function void delete(input index);** to delete the particular index.  
 
 code:
 
