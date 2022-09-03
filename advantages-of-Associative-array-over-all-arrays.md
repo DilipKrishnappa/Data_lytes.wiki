@@ -227,7 +227,7 @@ Dynamic array
 
 code:
 
-      `module dynamic;
+      module dynamic;
       int dyn [];
       initial
       begin
@@ -241,7 +241,7 @@ code:
 
 OUTPUT:  
 
-    `run -all
+     run -all
      verifying the values of each index, dyn[0] = 2  
      verifying the values of each index, dyn[1] = 7  
      verifying the values of each index, dyn[2] = 0  
@@ -253,8 +253,65 @@ OUTPUT:
      exit  
 
 
-In queue with pop and push operation. we can't trace the all element of array using fooreach loop. 
--for push operation the size of the array is increment and i is also increment it result in Killing process.
+**In queue with pop and push operation. we can't trace the all element of array using fooreach loop.**
+* for pop operation the size of the array is decrement and i is increment  
+* for push operation the size of the array is increment and i is also increment it result in Killing process. 
+  
+code: using pop operation
+
+     `module queue;
+     int que[$];
+     initial
+     begin
+      que = '{2,7,0,6,1,9,9,7};
+      foreach(que[i])begin
+      $display("verifying the values of each index, que[%0d] = %0d", i, que[i]);
+      que.pop_back();
+      end
+      end 
+   endmodule
+
+OUTPUT:  
+
+     run -all  
+     verifying the values of each index, que[0] = 2  
+     verifying the values of each index, que[1] = 7  
+     verifying the values of each index, que[2] = 0  
+     verifying the values of each index, que[3] = 6  
+     exit  
+
+code: using push operation
+
+     module queue;
+     int que[$];
+     initial
+     begin
+     que = '{2,7,0,6,1,9,9,7};
+     foreach(que[i])begin
+     $display("verifying the values of each index, que[%0d] = %0d", i, que[i]);
+         que.push_back(6);
+     end
+     end
+     endmodule 
+
+OUTPUT:
+
+    `run -all
+     verifying the values of each index, que[0] = 2
+     verifying the values of each index, que[1] = 7
+     verifying the values of each index, que[2] = 0
+     verifying the values of each index, que[3] = 6
+     verifying the values of each index, que[4] = 1
+     verifying the values of each index, que[5] = 9
+     verifying the values of each index, que[6] = 9
+     verifying the values of each index, que[7] = 7
+     verifying the values of each index, que[8] = 6
+     verifying the values of each index, que[9] = 6
+     verifying the values of each index, que[10] = 6
+     verifying the values of each index, que[11] = 6
+     verifying the values of each index, que[12] = 6
+     Result reached the maximum of 5000 lines. Killing process.
+     Execution interrupted or reached maximum runtime.
 
 
   
