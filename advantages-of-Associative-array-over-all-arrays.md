@@ -25,7 +25,7 @@ OUTPUT:
      the element exist= {"Dilip":12}   
      exit 
 
-* In Dynamic array & queue  there is no such method like  **exists** to find the array element if we use  **exists** in dynamic array the following error is occur:
+* In Dynamic array & queue  there is no such method like  **function exists(input index)** to find the array element if we use  **function exists(input index)** in dynamic array the following error is occur:
 Dynamic array:    
 code:  
 
