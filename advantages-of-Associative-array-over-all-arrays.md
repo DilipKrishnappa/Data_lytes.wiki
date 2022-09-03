@@ -219,7 +219,44 @@ OUTPUT:
 
 
 
+
+Dynamic array
+
+1. Dynamic array used to trace the each and every element in the array using the loops.
   
+
+code:
+
+      `module dynamic;
+      int dyn [];
+      initial
+      begin
+      dyn = new[8];
+      dyn = '{2,7,0,6,1,9,9,7};
+      foreach(dyn[i])begin
+        $display("verifying the values of each index, dyn[%0d] = %0d", i, dyn[i]);
+      end
+      end
+      endmodule 
+
+OUTPUT:  
+
+    `run -all
+     verifying the values of each index, dyn[0] = 2  
+     verifying the values of each index, dyn[1] = 7  
+     verifying the values of each index, dyn[2] = 0  
+     verifying the values of each index, dyn[3] = 6  
+     verifying the values of each index, dyn[4] = 1  
+     verifying the values of each index, dyn[5] = 9  
+     verifying the values of each index, dyn[6] = 9  
+     verifying the values of each index, dyn[7] = 7  
+     exit  
+
+
+In queue with pop and push operation. we can't trace the all element of array using fooreach loop. 
+-for push operation the size of the array is increment and i is also increment it result in Killing process.
+
+
   
 
 
