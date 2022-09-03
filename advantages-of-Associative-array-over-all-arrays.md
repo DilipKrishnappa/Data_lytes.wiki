@@ -53,7 +53,7 @@ Queue :
 
 code:
 
-    `module queue;
+    module queue;
      int que[$];
      initial
     begin
@@ -65,7 +65,7 @@ code:
 
 OUTPUT:  
 
-    `-- Compiling module queue    
+    -- Compiling module queue    
      ** Error (suppressible): (vlog-13276) testbench.sv(6): Could not find field/method name (exists) in 'que' of 'que.exists'.  
      ** Error (suppressible): (vlog-13276) testbench.sv(6): Could not find field/method name (exists) in 'que' of 'que.exists.$0'.  
      End time: 02:43:56 on Sep 03,2022, Elapsed time: 0:00:00
@@ -75,7 +75,7 @@ OUTPUT:
 
 code:
 
-    ` module associative;
+     module associative;
      int id[int];
     int name[string];
     int value[int];
@@ -92,7 +92,7 @@ code:
 
 OUTPUT:  
 
-     `run -all  
+     run -all  
      The id is =  {{4275:25} {4278:12} }  
      The name is =  {"Dilip":12}   
      The value is =  {50000:25}   
@@ -102,7 +102,7 @@ OUTPUT:
 
 code:
 
-    `module associative;
+    module associative;
     int id[int];
     int name[string];
     int value[int];
@@ -124,7 +124,7 @@ code:
 
 OUTPUT:   
 
-     `run -all  
+     run -all  
      The id is =  {{4275:25} {4278:12} }  
      The name is =  {"Dilip":12}   
      The value is =  {50000:25}   
