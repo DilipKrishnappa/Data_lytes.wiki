@@ -25,4 +25,50 @@ OUTPUT:
      the element exist= {"Dilip":12}   
      exit 
 
+* In Dynamic array & queue  there is no such method like  **exists** to find the array element if we use  **exists** in dynamic array the following error is occur:
+Dynamic array:    
+code:  
+
+      module dynamic;
+      int dyn [];
+      initial
+       begin
+      dyn = new[8];
+      dyn = '{2,7,0,6,1,9,9,7};
+      dyn.exists(0);
+      $display("the element of the dyn=%0p", dyn);
+      end
+    endmodule 
+
+OUTPUT:  
+
+       -- Compiling module dynamic
+        ** Error (suppressible): (vlog-13276) testbench.sv(7): Could not find field/method name (exists) in 'dyn' of 'dyn.exists'.  
+        ** Error (suppressible): (vlog-13276) testbench.sv(7): Could not find field/method name (exists) in 'dyn' of 'dyn.exists.$0'.  
+       End time: 02:35:57 on Sep 03,2022, Elapsed time: 0:00:00  
+       Errors: 2, Warnings: 0  
+
+
+Queue :
+
+code:
+
+    `module queue;
+     int que[$];
+     initial
+    begin
+      que = '{2,7,0,6,1,9,9,7};
+      que.exists(0);
+      $display("the element of the que=%0p", que);
+    end
+  endmodule
+
+OUTPUT:  
+
+    `-- Compiling module queue    
+     ** Error (suppressible): (vlog-13276) testbench.sv(111): Could not find field/method name (exists) in 'que' of 'que.exists'.  
+     ** Error (suppressible): (vlog-13276) testbench.sv(111): Could not find field/method name (exists) in 'que' of 'que.exists.$0'.  
+     End time: 02:43:56 on Sep 03,2022, Elapsed time: 0:00:00
+     Errors: 2, Warnings: 0
+
     
