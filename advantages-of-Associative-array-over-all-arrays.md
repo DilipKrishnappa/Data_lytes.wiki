@@ -71,7 +71,9 @@ OUTPUT:
      End time: 02:43:56 on Sep 03,2022, Elapsed time: 0:00:00
      Errors: 2, Warnings: 0
 
-**2.** In Associative array the **index type is of any data_type** can used but while in dynamic and queue **we can't use different data types for indexing**.
+**Associative array over dynamic array and queue.**
+
+**2.** **In Associative array the **index type is of any data_type** can used but while in dynamic and queue **we can't use different data types for indexing.****
 
 code:
 
@@ -97,6 +99,8 @@ OUTPUT:
      The name is =  {"Dilip":12}   
      The value is =  {50000:25}   
      exit  
+
+**Associative array over dynamic array and fixed array.**
 
 **3.** We can delete the particular index element in Associative array by using **function void delete(input index)** but in dynamic and fixed type we can't use **function void delete(input index)** to delete the particular index.  
 
