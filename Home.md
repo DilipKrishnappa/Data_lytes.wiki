@@ -1,7 +1,22 @@
+Method | Description | Example
+----|-----|---
+find.index()| used to find the index place | find.index(5)
+find () | used to find the element based on condition | find(5)
+
+![venkatesh](https://user-images.githubusercontent.com/110412474/188295404-06546dc9-7cd6-45bb-b6c3-fefc9ba7e6b0.gif)
+
+
+
 # Array Manipulation Method
 In the System Verilog the array Manipulation method are the built in method used to searching and ordering. The array manipulation method iterate through the each array element to evaluate the expression given by the with clause. The with clause is must for the some of the method and for some it is optional. "with" is refer to evaluate the existing array with the conditions.The below figure shows the Flow chart of Array Manipulation Method
 
 ![Array Manipulation Method](https://user-images.githubusercontent.com/110412474/186419438-45f9dc16-d26b-4846-a7a1-ba8c3da67a46.jpg)
+
+![array_find](https://user-images.githubusercontent.com/110412474/188294776-b836f667-2ca9-46cc-ba22-0902f88a3822.JPG)
+
+![array_find](https://user-images.githubusercontent.com/110412474/188294780-b7cbf755-8777-4167-9c90-05dbc63a09be.JPG)
+
+
  
                                         Fig.1: Flow chart of Array Manipulation Method
 ## Array Manipulation Method Cheat Sheet
